@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciclo da Maré</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div class="app">
+  <aside class="menu" aria-label="Menu principal">
+    <a class="marca" href="#/inicio">
+      <svg width="48" height="44" viewBox="0 0 48 44" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M24 30V12M24 20c-4-6-12-6-14-2M24 18c4-6 12-6 14-2M24 14c-2-6-8-8-11-6M24 14c2-6 8-8 11-6M24 30c-3-3-7-3-9 0M24 30c3-3 7-3 9 0M6 34c6-3 12-3 18 0s12 3 18 0M10 39c5-2 9-2 14 0s9 2 14 0"/></svg>
+      <span>Ciclo<br>da Maré</span>
+    </a>
+    <nav id="menu"></nav>
+    <div class="sep"><nav id="menu-config"></nav></div>
+    <svg class="folhas" viewBox="0 0 236 170" aria-hidden="true"><path d="M20 170C30 120 60 90 110 70C80 110 60 140 50 170z" fill="#4E8A4C"/><path d="M60 170C80 110 130 80 190 75C150 110 110 140 95 170z" fill="#6FA85A"/><path d="M0 120C30 110 55 120 70 150C40 150 15 140 0 120z" fill="#3D7442"/><path d="M110 170C130 135 170 120 220 125C190 140 160 155 145 170z" fill="#5B9650"/></svg>
+  </aside>
+  <main class="conteudo">
+    <div class="topo">
+      <form class="busca" id="form-busca" role="search">
+        <label for="busca" class="sr">Buscar família, lote ou ponto de pesca</label>
+        <input id="busca" type="search" placeholder="Buscar família, lote ou ponto de pesca…">
+      </form>
+      <div class="usuario">
+        <label for="perfil" class="sr">Perfil de acesso</label>
+        <select id="perfil" class="perfil">
+          <option value="agente">Agente de Saúde</option>
+          <option value="nutricionista">Nutricionista</option>
+          <option value="gestor">Gestor(a) municipal</option>
+        </select>
+        <span class="avatar" id="avatar" aria-hidden="true">A</span>
+      </div>
+    </div>
+    <div id="tela" tabindex="-1"></div>
+  </main>
+</div>
+<dialog id="dialogo"></dialog>
+
+<!-- Gerador de QR code (biblioteca qrcode-generator, MIT, funciona sem internet) -->
+<script src="js/vendor/qrcode.js"></script>
+<script src="js/dados.js"></script>
+<script src="js/nutricao.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
